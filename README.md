@@ -1,7 +1,7 @@
 # Stochastic Milk Valorisation with Contract Decisions under Milk Supply and Price Uncertainty
 
 Code accompanying the MSc thesis *Stochastic Milk Valorisation with Contract Decisions under Milk Supply and Price Uncertainty*
-(MSc Analytics and Operations Research in Logistics, Erasmus University Rotterdam), by Teake Hiemstra.
+(MSc Analytics and Operations Research in Logistics, Erasmus University Rotterdam)
 
 The code builds a multi-stage stochastic optimisation model for the valorisation of raw milk. It decides how milk is processed into products, transported and sold, and which contracts to sign while milk supply and prices are
 uncertain. The model is solved with nested Benders decomposition and evaluated against a deterministic
