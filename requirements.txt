@@ -1,0 +1,17 @@
+# Python 3.12. Exact versions used for the thesis results.
+# gurobipy requires a Gurobi licence (free for academic use).
+gurobipy==13.0.2
+matplotlib==3.10.9
+networkx==3.6.1
+numpy==2.4.4
+pandas==3.0.2
+plotly==6.7.0
+scikit-learn==1.9.0
+scipy==1.17.1
+seaborn==0.13.2
+statsmodels==0.14.6
+tqdm==4.67.3
+
+# Excel readers used by pandas (.xlsx and .xls input files)
+openpyxl==3.1.5
+xlrd==2.0.2

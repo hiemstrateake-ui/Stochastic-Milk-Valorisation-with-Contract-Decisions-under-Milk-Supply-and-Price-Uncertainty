@@ -1,0 +1,70 @@
+# =====================================================================
+# This repository contains code only. Input data and model outputs are
+# confidential (FrieslandCampina) and must never be committed.
+# To deliberately commit a file that matches a rule below, add an
+# exception line starting with "!" (e.g. !docs/model_overview.png).
+# =====================================================================
+
+# --- Confidential input data -----------------------------------------
+trail_data/
+demand_data/
+data/*
+!data/README.md
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.parquet
+*.pkl
+*.pickle
+*.json
+
+# --- Model outputs ----------------------------------------------------
+# Result folders written by the scripts
+Scenario_analysis/
+comparing_scenario_trees/
+correlation_mat/
+Autocorrelation_plots/
+trust_region_performance/
+results/
+outputs/
+_local_outputs/
+
+# Plots and reports
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.html
+*.txt
+!requirements.txt
+
+# Gurobi model / solution / log files
+*.ilp
+*.lp
+*.mps
+*.sol
+*.log
+
+# --- Licences and secrets ---------------------------------------------
+gurobi.lic
+*.lic
+.env
+
+# --- Python -----------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Editors / OS -----------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
